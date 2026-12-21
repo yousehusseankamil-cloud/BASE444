@@ -1,4 +1,8 @@
-BASE444
+<p align="center">
+   <img src="BASE444 Logo.jpg"
+  width="220" alt="BASE44 Logo">
+</p>
+#BASE444
 
 Your Money. Your Goals. Your Control.
 
